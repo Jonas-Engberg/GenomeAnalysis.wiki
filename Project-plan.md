@@ -43,7 +43,7 @@ The Assembly of metagenome, Phylogenetic placement and aligner are all steps tha
 
 **Time frame**
 
-The timeframe and my final deadlines for this project is below. I will however be in my intention to be 3 days in ahead of the deadlines below to have extra time for eventual reruns and mistakes. To ensure that there is enough time to do a complete analysis of the data the software's have to be done a few days before that.
+To make sure that the project will be don within the boardees ofthis course timeline I have set up continuous deadlines that I have to restrict myself to, to not spend too much or too little time on each important step in this process. I will however be in my intention to be 3 days in ahead of the deadlines below to have extra time for eventual reruns and mistakes. To ensure that there is enough time to do a complete analysis of the data the software's have to be done a few days before that.
 
 | Deadline | Analysis completed |
 | -------- | ------------ |
