@@ -29,19 +29,17 @@ The softwares aproxomate running time and data formats are below:
 | Step | Analysis | Software that will be used| Running time (on Uppmax) | input data format| output data format|
 | - | ------------- | ------------- | ------------- | ------------------ | ------------- | 
 | 1 | Reads quality control    | FastQ  | ~15 min  | fastq | HTML report|
-| 2 | Reads preprocessing      | Trimmomatic | N/A | ----- |  --------- |
+| 2 | Reads preprocessing on the RNA    | Trimmomatic | N/A | ----- |  --------- |
 | 3 | Assembly of metagenome   | Megahit  | ~ 6h  (2 cores) | fastq | fasta |
-| 4 | Binning                  | Metabat  | < 30 min  (2 cores) | fasta | fasta|
-| 5 | QC of assembly and bins  | CheckM  | ~ 2h (2 cores) | -------- | --------|
-| 6 | Functional annotation | Prokka  | ~1h (2 cores) | fasta | Annotations in GFF3 format and other standards-compliant output files|
-| 7 | Basic phylogenetic placement to bins  | PhyloPhan  | ~6h (2 cores) | genome file, multifasta file | Tree file (Newwisck format), PhyloXML file|
-| 8 | Assembly evaluation | metaQUAST | ~ 45 min locally (2 cores) | fasta | report files |
+| 4 | Assembly evaluation      | metaQUAST | ~ 45 min locally (2 cores) | fasta | report files |
+| 5 | Binning                  | Metabat  | < 30 min  (2 cores) | fasta | fasta|
+| 6 | Quality control of bins  | CheckM, metaQUAST  | ~ 2h, 45 min locally  | fasta | --------|
+| 7 | Functional annotation | Prokka  | ~1h (2 cores) | fasta | Annotations in GFF3 format and other standards-compliant output files|
+| 8 | Basic phylogenetic placement to bins  | PhyloPhan  | ~6h (2 cores) | genome file, multifasta file | Tree file (Newwisck format), PhyloXML file|
 | 9 | Mapping/Aligner  | BWA  | ~4-6h (2 cores) | fasta/fast1 | Alignment in SAM format|
 | 10 | Analysis of activity  | DESeq2  | N/A |  Alignment in SAM format, Annotation in GFF3 format | ------- |
 
 The Assembly of metagenome, Phylogenetic placement and aligner are all steps that will take upwards of 6 hours each. Before running these analysis extra validation of the code has to be done, because of the cost of rerunning them.
-
-**Limitations**
 
 **Time frame**
 
