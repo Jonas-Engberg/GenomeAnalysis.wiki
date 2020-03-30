@@ -6,9 +6,9 @@ The northen Gulf Of Mexico is a marine region that experiences seasonally low le
 
 ## My aims
 
-The main aim of my project is to validate the metabolic activity analysis results the paper got to see that using a similar approach will also indicate active metabolism in all groups. I also wish to do a further deep dive into at what respiratory genes the different species/bins in the sample has and compare it against public databases to see if there exists some prior knowledge about the these genes and which what they say about their repiratory. I hope that this will be of use to get a better understanding of the ecosystem and adaptation of the bacteria living there.
+The main aim of my project is to validate the metabolic activity analysis results the paper got to see that using a similar approach will also indicate active metabolism in all groups. I also wish to do a further deep dive into at what respiratory genes the different species/bins in the sample has and compare it against public databases to see if there exists some prior knowledge about the these genes and which what they say about their respiratory. I hope that this will be of use to get a better understanding of the ecosystem and adaptation of the bacteria living there.
 
-Another important aim of my project is get both an understanding and some practical experience in using different bioinformatic tools for analyzing genomic data on a remote servercluster and to learn to face challenges that appear along the way. 
+Another important aim of my project is get both an understanding and some practical experience in using different bioinformatic tools for analyzing genomic data on a remote server cluster and to learn to face challenges that appear along the way. 
 
 ## Data structure
 
@@ -28,7 +28,7 @@ The main steps that will be done are:
 I will start off by running the raw data through a reads quality control and evaluate the quality of the data using the FastQ software. It the data contains parts of low quality or adapters still present I want to be aware of that to be able to eventually remove them. 
 
 ### Reads preprocessing on the RNA  
-After the quality has been assesed I will do do preads preprocessing on the RNA. If the DNA had not had this step already done in our dataset, this would have been done for that too. This analysis will be done using the Trimmomatic software.
+After the quality has been assessed I will do reads preprocessing on the RNA. If the DNA had not had this step already done in our dataset, this would have been done for that too. This analysis will be done using the Trimmomatic software.
 
 ### Metagenome Assembly and evaluation
 After the reads have been preprocessed the next step is to  assemble them into contigs. As we are trying to analyze a metagenomic Illumina reads the software I will use is Megahit. Megahit is suitable for exactly complex next generation sequencing metagenomic reads.
@@ -39,7 +39,7 @@ An assessment of the assembly will then be done using metaQUAST software. The as
 The next big step is binning of the chosen contigs into start binning them on similarities like G/C content and frequency levels, which hopefully every bin will be an individual specie. For binning I will use Metabat, a software specifically designed for automatic metagenomic binning. Using CheckM I can determine the quality of the binning together with the estimate of the taxonomic assignment and see if there are contamination of genes. MetaQuast will also be used to evaluate how good the genome assembly is.
 
 ### Functional annotation
-After binning I will annotate and predict what genetic elements the bins encode. I will be using the automatic annotation software Prokka to make this annotation feasable during the limited time I have during this course. Note that this software usually makes mistakes and a manual curated and annotated binning in complement to the automatic software is usually a better stratergy.
+After binning I will annotate and predict what genetic elements the bins encode. I will be using the automatic annotation software Prokka to make this annotation feasible during the limited time I have during this course. Note that this software usually makes mistakes and a manual curated and annotated binning in complement to the automatic software is usually a better strategy.
 
 ### Phylogenetic placement to bins
 The next step is to know what organisms we are working with. To do this the Phylophlan software will be used to generate phylogenetic tree-files to be able to classify the evolutionary relationship between species.
@@ -51,7 +51,7 @@ To further analyze the data the reads will be aligned a reference to determine r
 To get a sense of expression difference between the samples the R package DESeq2 will be used. Before expression analysis can be done the number of reads will be mapped against each genes, and imported into R.  
 
 ### Extra expression analysis of respiratory genes
-I will also do a deepdive and analyzde the expression data of respiratory genes. This will be done by assessing the functional annotation and manually checking their expression analysis levels in the different species. I hope I can conclude what bins/species uses express what type of respiratory function.
+I will also do a deepdive and analyze the expression data of respiratory genes. This will be done by assessing the functional annotation and manually checking their expression analysis levels in the different species. I hope I can conclude what bins/species uses express what type of respiratory function.
 
 The software that I will be using together with their approximate running time and data formats are listed below:
 
