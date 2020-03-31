@@ -51,7 +51,7 @@ To further analyze the data the reads will be aligned a reference to determine r
 To get a sense of expression difference between the samples the R package DESeq2 will be used. Before expression analysis can be done the number of reads will be mapped against each genes, and imported into R.  
 
 ### Extra expression analysis of respiratory genes
-I will also do a deepdive and analyze the expression data of respiratory genes. This will be done by assessing the functional annotation and manually checking their expression analysis levels in the different species. I hope I can conclude what bins/species uses express what type of respiratory function.
+I will also do a deep dive and analyze the expression data of respiratory genes. This will be done by assessing the functional annotation and manually checking their expression analysis levels in the different species. I hope I can conclude what bins/species uses express what type of respiratory function.
 
 The software that I will be using together with their approximate running time and data formats are listed below:
 
@@ -72,7 +72,7 @@ The Assembly of metagenome, Phylogenetic placement and aligner are all steps tha
 
 ## Time frame
 
-To make sure that the project will be don within the boardees ofthis course timeline I have set up continuous deadlines that I have to restrict myself to, to not spend too much or too little time on each important step in this process. I will however be in my intention to be 3 days in ahead of the deadlines below to have extra time for eventual reruns and mistakes. To ensure that there is enough time to do a complete analysis of the data the software's have to be done a few days before that.
+To make sure that the project will be done within the borders of this course timeline I have set up continuous deadlines that I have to restrict myself to, to not spend too much or too little time on each important step in this process. It will however be in my intention to be 3 days in ahead of the deadlines below to have extra time for eventual reruns and mistakes.
 
 | Deadline | Analysis completed |
 | -------- | ------------ |
