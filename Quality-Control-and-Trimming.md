@@ -6,7 +6,7 @@ Before any analysis can take place it is necessary to evaluate the quality of th
 
 ## Results
 ### Quality Control of RNA-untrimmed
-Known Illumina adapters aswell as other low quality regions are present of low quality r 
+Known Illumina adapters aswell as other low quality regions are present of low quality.
 ### Quality Control of RNA-trimmed
 
 ## Discussion
