@@ -2,11 +2,11 @@
 
 ## Introduction
 
-Before any analysis can take place it is nessecary to evaluate the quality of the sequeces to make sure that the raw data does not have any major quality issues. To do this assessment _FastQC_ was used on the available raw-data, `DNA_trimmed` and `RNA_untrimmed`. The RNA_untrimmed had low quality, thus trimming using _trimmomatic_ was done, and another QC using _FastQC_ on the trimmed RNA was performed to evaluate that the results had improved.
+Before any analysis can take place it is necessary to evaluate the quality of the sequences to make sure that the raw data does not have any major quality issues. To do this assessment _FastQC_ was used on the available raw-data, `DNA_trimmed` and `RNA_untrimmed`. The RNA_untrimmed had low quality, thus trimming using _trimmomatic_ was done, and another QC using _FastQC_ on the trimmed RNA was performed to evaluate that the results had improved.
 
 ## Results
 ### Quality Control of RNA-untrimmed
-
+Known Illumina adapters aswell as other low quality regions are present of low quality r 
 ### Quality Control of RNA-trimmed
 
 ## Discussion
